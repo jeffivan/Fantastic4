@@ -145,5 +145,11 @@ A second ECG-derived respiration method could improve reliability.
 Team
 
 Team: Fantastic 4
-Members: Dharnesh, Preetam, Nischall, Jeffrey
+
+Members: 
+Dharnesh (Hardware implementation)
+Preetam (Dashboard and testing)
+Nischall (Software and User interface implementation)
+Jeffrey (Software and documentation)
+
 Institution: Christ university
